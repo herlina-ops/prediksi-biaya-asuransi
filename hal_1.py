@@ -6,7 +6,7 @@ from pathlib import Path
 
 st.set_page_config(layout="wide")
 
-DATA_PATH = Path(__file__).parent / "dataset/insurance.csv"
+DATA_PATH = Path(__file__).parent / "insurance.csv"
 
 
 @st.cache_data
